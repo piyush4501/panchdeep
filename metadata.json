@@ -1,0 +1,6 @@
+{
+  "name": "Panchdeep",
+  "description": "Your family's daily and yearly calendar, with panchang, numbers and timings explained honestly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

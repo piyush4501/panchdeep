@@ -1,0 +1,6 @@
+{
+  "summary":  "Architectural and product design plan for Dinman (दिनमान), a bilingual Hindi/English Indian family Panchang, Numerology, and Muhurat web application built in React, TypeScript, and Tailwind CSS with real Lahiri Ayanamsa astronomy, switchable Purnimant/Amant traditions, device-local privacy, and Canvas share cards.",
+  "updatedAt":  "2026-12-11T11:09:33.633511488Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
