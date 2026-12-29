@@ -19,6 +19,14 @@ View your app in AI Studio: https://ai.studio/apps/a46e0d57-31e5-4817-8c5c-b4af4
 3. Run the app:
    `npm run dev`
 
+## Publishing
+
+Every push to `main` is checked, built and published to https://piyush4501.github.io/panchdeep/ by
+`.github/workflows/deploy.yml`. This needs one setting, once: **Settings > Pages > Source > GitHub Actions**.
+
+If the address changes, update the `og:image` and `twitter:image` links in `index.html`. They must be full
+addresses, or shared links show no picture.
+
 ## Settings to fill in
 
 - **WhatsApp number for puja requests:** `PUJA_WHATSAPP_NUMBER` in `src/components/PujaRequestSheet.tsx`

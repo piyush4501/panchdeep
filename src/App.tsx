@@ -434,7 +434,7 @@ export default function App() {
           >
             <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#F2CF7C]/85 bg-[#520B13] shadow-[0_0_12px_rgba(242,207,124,0.3)]">
               <img
-                src="/icon-192.png"
+                src={`${import.meta.env.BASE_URL}icon-192.png`}
                 alt=""
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover"

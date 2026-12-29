@@ -64,7 +64,7 @@ export function OpeningIntro({ lang, onFinish }: OpeningIntroProps) {
           }`}
         >
           <img
-            src="/icon-512.png"
+            src={`${import.meta.env.BASE_URL}icon-512.png`}
             alt="Panchdeep Five-Flame Lotus Emblem"
             referrerPolicy="no-referrer"
             className="h-full w-full object-cover"

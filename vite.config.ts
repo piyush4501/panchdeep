@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative URLs, so the build works both at github.io/panchdeep/ and at the
+    // root of a custom domain.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
